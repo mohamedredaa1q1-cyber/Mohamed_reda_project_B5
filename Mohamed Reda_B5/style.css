@@ -1,0 +1,61 @@
+body {
+  transition: 0.3s;
+}
+
+/* Sections */
+section {
+  padding-top: 80px;
+}
+
+/* Home */
+#home {
+  background: #f8f9fa;
+}
+
+/* Cards */
+.project-card {
+  transition: 0.3s;
+}
+
+.project-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* 🔥 DARK MODE كامل */
+.dark {
+  background-color: #121212 !important;
+  color: white !important;
+}
+
+/* كل السكاشن */
+.dark section {
+  background-color: #121212 !important;
+}
+
+/* النصوص */
+.dark h1,
+.dark h2,
+.dark h5,
+.dark p {
+  color: white !important;
+}
+
+/* الكارد */
+.dark .card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+/* الهيرو */
+.dark #home {
+  background-color: #121212;
+}
+
+/* الفورم */
+.dark input,
+.dark textarea {
+  background-color: #333;
+  color: white;
+  border: 1px solid #555;
+}

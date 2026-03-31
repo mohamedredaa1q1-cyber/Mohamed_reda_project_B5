@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Reda Portfolio</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Mohamed Reda</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+      ☰
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <button onclick="toggleMode()" class="btn btn-light ms-2">🌙</button>
+  </div>
+</nav>
+
+<!-- Home -->
+<section id="home" class="vh-100 d-flex align-items-center text-center">
+  <div class="container">
+    <h1>Hello, I'm Mohamed Reda 👋</h1>
+    <p class="lead">Student & Web Developer</p>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-5 text-center">
+  <div class="container">
+    <h2>About Me</h2>
+    <p>I am a student at WE School, I love web development.</p>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="py-5 text-center">
+  <div class="container">
+    <h2>My Projects</h2>
+
+    <div class="row mt-4">
+
+      <!-- Portfolio -->
+      <div class="col-md-6">
+        <a href="#" target="_blank" class="text-decoration-none">
+          <div class="card p-3 project-card">
+            <h5>Portfolio Website</h5>
+            <p>My personal website</p>
+          </div>
+        </a>
+      </div>
+
+      <!-- Calculator -->
+      <div class="col-md-6">
+        <a href="Mohamed Reda.pdf" target="_blank" class="text-decoration-none">
+          <div class="card p-3 project-card">
+            <h5>Calculator</h5>
+            <p>Simple JS calculator</p>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-5 text-center">
+  <div class="container">
+    <h2>Contact Me</h2>
+
+    <form onsubmit="return validateForm()" class="w-50 mx-auto">
+      <input type="text" id="name" class="form-control mb-3" placeholder="Your Name">
+      <input type="email" id="email" class="form-control mb-3" placeholder="Your Email">
+      <textarea id="message" class="form-control mb-3" placeholder="Your Message"></textarea>
+      <button class="btn btn-primary">Send</button>
+    </form>
+
+  </div>
+</section>
+
+<!-- Back to top -->
+<button id="topBtn" onclick="scrollToTop()" class="btn btn-primary position-fixed bottom-0 end-0 m-3">⬆</button>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
